@@ -1,0 +1,1 @@
+This is a repo that can be used in @AndreasCzakaj courses like his [typescript-repository](https://github.com/AndreasCzakaj/courses-cleancode-typescript)
